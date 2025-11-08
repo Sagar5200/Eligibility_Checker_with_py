@@ -1,0 +1,42 @@
+h
+/* static/styles.css */
+
+/*
+* NOTE: Most styling is now handled by Bootstrap classes in index.html (e.g.,
+* .card, .btn-primary, .form-select, .bg-light).
+* This file is primarily used for utility classes and minor overrides.
+*/
+
+/* 1. Essential Utility Class */
+.hidden {
+    display: none !important;
+}
+
+/* 2. Custom Result Message Styles (Adjusting Bootstrap Alert appearance) */
+
+/* The base class used for the result message container */
+.message-box {
+    margin-top: 15px;
+    /* Ensures spacing between the form and the result */
+}
+
+/* You no longer need .eligible or .not-eligible classes 
+   if you are using Bootstrap's built-in alert classes:
+   
+   - For success: alert-success
+   - For danger: alert-danger
+   
+   If you still want to override the default Bootstrap alert colors, 
+   you would target them specifically: */
+
+/* Override for Success Alert (Eligible) */
+.alert-success {
+    /* Example: Make the success border slightly darker than default */
+    border-left: 5px solid #1e7e34;
+}
+
+/* Override for Danger Alert (Not Eligible) */
+.alert-danger {
+    /* Example: Make the danger border slightly darker than default */
+    border-left: 5px solid #a71d2a;
+}
